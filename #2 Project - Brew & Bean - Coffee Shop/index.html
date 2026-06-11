@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew &amp; Bean – Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Brew &amp; Bean</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search…">
+        <button id="searchBtn" aria-label="Search">🔍</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    
+    <section class="hero">
+
+      <!-- Text column -->
+      <div class="hero-text">
+        <span class="hero-eyebrow">Specialty Coffee</span>
+
+        <h2>
+          <span class="line-light">Wake up</span>
+          <span class="line-accent">&amp; smell</span>
+          <span class="line-italic">the coffee.</span>
+        </h2>
+
+        <p>Every cup is a small ceremony. We source single-origin beans from the world's finest growing regions and roast them in-house, just days before they reach your hands.</p>
+
+        <div class="hero-ctas">
+          <a href="menu.html" class="btn-primary">Explore Our Menu</a>
+          <a href="about.html" class="btn-ghost">Our Story</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Origins</span>
+          </div>
+          <div>
+            <span class="stat-num">6</span>
+            <span class="stat-label">Locations</span>
+          </div>
+          <div>
+            <span class="stat-num">8yr</span>
+            <span class="stat-label">Roasting</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coffee cup illustration -->
+      <div class="hero-cup">
+        <div class="cup-badge">
+          <span class="badge-top">Est.</span>
+          <span class="badge-num">2016</span>
+          <span class="badge-bot">Since</span>
+        </div>
+
+        <svg width="320" height="440" viewBox="0 0 320 440"
+             xmlns="http://www.w3.org/2000/svg"
+             role="img"
+             aria-label="Illustrated espresso cup with latte art and rising steam">
+          <title>Brew &amp; Bean coffee cup</title>
+          <desc>Hand-crafted espresso cup with saucer, latte-art heart, and steam wisps</desc>
+          <defs>
+            <radialGradient id="cupGrad" cx="42%" cy="35%" r="65%">
+              <stop offset="0%"   stop-color="#3d2210"/>
+              <stop offset="100%" stop-color="#1C0F07"/>
+            </radialGradient>
+            <radialGradient id="coffeeGrad" cx="50%" cy="30%" r="60%">
+              <stop offset="0%"   stop-color="#7a4a1e"/>
+              <stop offset="60%"  stop-color="#4a2a0e"/>
+              <stop offset="100%" stop-color="#2a1408"/>
+            </radialGradient>
+            <radialGradient id="saucerGrad" cx="50%" cy="30%" r="70%">
+              <stop offset="0%"   stop-color="#3a200e"/>
+              <stop offset="100%" stop-color="#1C0F07"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Floating coffee beans -->
+          <g transform="translate(38,155) rotate(-32)">
+            <ellipse cx="0" cy="0" rx="13" ry="8" fill="#5a3210" opacity="0.7"/>
+            <line x1="-10" y1="0" x2="10" y2="0" stroke="#3a1e08" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+          </g>
+          <g transform="translate(278,200) rotate(18)">
+            <ellipse cx="0" cy="0" rx="11" ry="7" fill="#5a3210" opacity="0.55"/>
+            <line x1="-8" y1="0" x2="8" y2="0" stroke="#3a1e08" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+          </g>
+          <g transform="translate(60,320) rotate(55)">
+            <ellipse cx="0" cy="0" rx="10" ry="6" fill="#5a3210" opacity="0.5"/>
+            <line x1="-7.5" y1="0" x2="7.5" y2="0" stroke="#3a1e08" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+          </g>
+          <g transform="translate(265,310) rotate(-15)">
+            <ellipse cx="0" cy="0" rx="12" ry="7.5" fill="#5a3210" opacity="0.6"/>
+            <line x1="-9" y1="0" x2="9" y2="0" stroke="#3a1e08" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+          </g>
+
+          <!-- Steam wisps -->
+          <path d="M160 110 C156 98,168 88,162 75 C156 62,170 52,163 40"
+                fill="none" stroke="#E8DED0" stroke-width="2.5" stroke-linecap="round" opacity="0.18"/>
+          <path d="M132 116 C128 104,140 95,134 83 C128 71,140 62,134 50"
+                fill="none" stroke="#E8DED0" stroke-width="2" stroke-linecap="round" opacity="0.12"/>
+          <path d="M190 113 C186 101,197 92,192 80 C186 68,198 58,192 46"
+                fill="none" stroke="#E8DED0" stroke-width="2" stroke-linecap="round" opacity="0.12"/>
+
+          <!-- Saucer shadow -->
+          <ellipse cx="160" cy="395" rx="105" ry="10" fill="#0e0704" opacity="0.6"/>
+
+          <!-- Saucer -->
+          <ellipse cx="160" cy="378" rx="108" ry="20" fill="url(#saucerGrad)" stroke="#C4762A" stroke-width="0.8" opacity="0.9"/>
+          <ellipse cx="160" cy="376" rx="98"  ry="16" fill="none" stroke="#C4762A" stroke-width="0.4" opacity="0.4"/>
+          <ellipse cx="160" cy="375" rx="38"  ry="7"  fill="#140b04" opacity="0.5"/>
+
+          <!-- Cup body -->
+          <path d="M100 170 Q95 290,98 350 Q100 370,160 375 Q220 370,222 350 Q225 290,220 170 Z"
+                fill="url(#cupGrad)" stroke="#C4762A" stroke-width="0.7"/>
+
+          <!-- Cup rim -->
+          <ellipse cx="160" cy="170" rx="60" ry="14" fill="#2a1508" stroke="#C4762A" stroke-width="0.8"/>
+          <ellipse cx="160" cy="170" rx="54" ry="11" fill="#1C0F07" stroke="#C4762A" stroke-width="0.4" opacity="0.7"/>
+
+          <!-- Coffee surface -->
+          <ellipse cx="160" cy="172" rx="52" ry="10" fill="url(#coffeeGrad)"/>
+          <ellipse cx="160" cy="172" rx="28" ry="5.5" fill="#8a5a28" opacity="0.5"/>
+
+          <!-- Latte art heart -->
+          <path d="M148 170 C146 167,152 165,155 169 C158 165,164 167,162 170 C160 173,155 176,155 176 C155 176,150 173,148 170 Z"
+                fill="#d4903c" opacity="0.75"/>
+          <path d="M155 176 C155 180,157 184,160 186"
+                fill="none" stroke="#d4903c" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+
+          <!-- Handle -->
+          <path d="M220 210 C255 210,260 230,258 255 C256 278,248 290,220 292"
+                fill="none" stroke="#C4762A" stroke-width="8" stroke-linecap="round"/>
+          <path d="M220 210 C248 212,252 228,251 253 C249 273,242 284,220 286"
+                fill="none" stroke="#2a1508" stroke-width="4" stroke-linecap="round"/>
+
+          <!-- Highlight + decorative rings -->
+          <path d="M115 185 Q108 265,110 340"
+                fill="none" stroke="rgba(245,236,215,0.07)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M100 340 Q100 367,130 373 Q160 376,190 373 Q220 367,220 340"
+                fill="none" stroke="#C4762A" stroke-width="0.4" opacity="0.4"/>
+          <path d="M103 255 Q105 257,160 260 Q215 257,217 255"
+                fill="none" stroke="#C4762A" stroke-width="0.4" opacity="0.35"/>
+        </svg>
+      </div>
+
+    </section><!-- /hero -->
+
+
+    <!-- ════════════════════════════
+         MENU PREVIEW
+    ════════════════════════════ -->
+    <section class="menu">
+      <h2>Our Menu</h2>
+      <p class="menu-subtitle">Crafted with single-origin beans, roasted fresh every week.</p>
+
+      <ul id="menuList">
+        <li>
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=300" alt="Espresso">
+          <h3>Espresso</h3>
+          <p>Rich and bold, the foundation of many coffee drinks.</p>
+          <p class="price">$3.00</p>
+        </li>
+        <li>
+          <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=300" alt="Latte">
+          <h3>Latte</h3>
+          <p>A smooth and creamy coffee with steamed milk.</p>
+          <p class="price">$3.50</p>
+        </li>
+        <li>
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=300" alt="Cappuccino">
+          <h3>Cappuccino</h3>
+          <p>A perfect balance of espresso, steamed milk, and foam.</p>
+          <p class="price">$3.75</p>
+        </li>
+        <li>
+          <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?w=300" alt="Americano">
+          <h3>Americano</h3>
+          <p>Espresso diluted with hot water for a milder taste.</p>
+          <p class="price">$3.25</p>
+        </li>
+        <li>
+          <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=300" alt="Mocha">
+          <h3>Mocha</h3>
+          <p>Delicious chocolate-flavored coffee with steamed milk.</p>
+          <p class="price">$4.00</p>
+        </li>
+      </ul>
+
+      <p id="noResults">No coffee found! Try a different search ☕</p>
+    </section>
+
+
+    <!-- ABOUT  -->
+    <section class="about">
+      <h2>Our Story</h2>
+      <p>We started Brew &amp; Bean in 2016 with one goal — great coffee for everyone. From a small kiosk to your favourite coffee destination, every cup tells our story.</p>
+      <a href="about.html" class="btn-primary">Meet the Team</a>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Brew &amp; Bean. All rights reserved.</p>
+  </footer>
+
+
+
+</body>
+</html>
